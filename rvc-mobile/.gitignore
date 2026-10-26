@@ -1,0 +1,33 @@
+# Android build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/app/.cxx/
+android/app/src/main/assets/*.tflite
+
+# Release signing (never commit)
+android/keystore.properties
+
+# Python cache / build
+__pycache__/
+*.pyc
+
+# Backups / temp
+*.orig
+*.bak_*.py
+
+# Model assets (huge, not versioned)
+android/app/src/main/assets/models/
+
+# QNN SDK headers (QTI license, not redistributed; copy from your QNN SDK install)
+native/qnn_include/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Shared source backup (huge, not versioned)
+model-builder/shared_src/

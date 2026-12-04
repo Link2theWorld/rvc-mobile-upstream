@@ -22,3 +22,9 @@
 ## 许可
 
 GPL-3.0，见 `LICENSE`。
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/rvc-mobile-upstream/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/rvc-mobile-upstream/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
